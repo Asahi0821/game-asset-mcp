@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "绿色角色",
+        "type": "角色",
+        "tags": ["绿色", "像素", "玩家"],
+        "path": "characters/green-player.png"
+    },
+    {
+        "id": 2,
+        "name": "蓝色角色",
+        "type": "角色",
+        "tags": ["蓝色", "像素", "玩家"],
+        "path": "characters/blue-player.png"
+    },
+    {
+        "id": 3,
+        "name": "粉色角色",
+        "type": "角色",
+        "tags": ["粉色", "像素", "玩家"],
+        "path": "characters/pink-player.png"
+    }
+]
